@@ -1,0 +1,17 @@
+<template>
+  <main>
+
+    <h1>Tentang Kami</h1>
+
+    <p>
+      Onlineshop ini dikelola oleh siswa SMK Yadika Soreang jurusan PPLG.
+    </p>
+
+  </main>
+</template>
+
+<style scoped>
+main{
+  padding:30px;
+}
+</style>
