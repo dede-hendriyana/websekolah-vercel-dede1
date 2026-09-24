@@ -4,7 +4,7 @@
     <h1>Selamat Datang di Onlineshop Sekolah</h1>
 
     <p>
-      Belanja gampang, sekolah senang.
+      Belanja mudah, sekolah senangggggggggggggggggggggggggggggggggggg.
     </p>
 
   </main>
